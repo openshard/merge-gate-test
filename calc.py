@@ -4,3 +4,4 @@ def add(a, b):
 
 def double(a):
     return add(a, a)
+# doubles a number
